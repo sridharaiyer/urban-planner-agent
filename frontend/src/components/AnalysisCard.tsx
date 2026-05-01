@@ -11,6 +11,8 @@ interface Props {
   loading: boolean;
   onRun: () => void;
   stepNumber: number;
+  disabled?: boolean;
+  disabledMessage?: string;
 }
 
 /* Wrap every <table> in a scrollable container so wide tables don't overflow */
@@ -29,6 +31,8 @@ export default function AnalysisCard({
   loading,
   onRun,
   stepNumber,
+  disabled = false,
+  disabledMessage,
 }: Props) {
   return (
     <div className="rounded-lg border border-gray-200 bg-white p-6 shadow-sm">
@@ -48,6 +52,10 @@ export default function AnalysisCard({
         <div className="flex items-center gap-2 text-sm text-gray-400">
           <span className="inline-block h-4 w-4 animate-spin rounded-full border-2 border-blue-500 border-t-transparent" />
           Analyzing…
+        </div>
+      ) : disabled ? (
+        <div className="rounded-md bg-amber-50 border border-amber-200 p-3 text-sm text-amber-700">
+          {disabledMessage || "Complete the previous steps first."}
         </div>
       ) : (
         <button

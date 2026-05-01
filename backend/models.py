@@ -6,6 +6,7 @@ class AnalysisRequest(BaseModel):
     query: Optional[str] = None
     factor: Optional[str] = None
     location: Optional[str] = None
+    context: Optional[str] = None
 
 
 class ChatRequest(BaseModel):

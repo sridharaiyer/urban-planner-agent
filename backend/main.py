@@ -85,6 +85,14 @@ async def analyze_recommendations(req: AnalysisRequest):
     query = req.query or "Recommend infrastructure interventions to reduce crashes."
     if req.factor:
         query += f" Focus on addressing: {req.factor}"
+    if req.context:
+        query += (
+            "\n\n--- PRIOR ANALYSIS FROM OTHER AGENTS ---\n"
+            f"{req.context}\n"
+            "--- END PRIOR ANALYSIS ---\n\n"
+            "Use the findings above as your primary input. "
+            "You may call tools to gather additional details if needed."
+        )
     return AnalysisResponse(analysis=await _run_agent("recommendation", query))
 
 
