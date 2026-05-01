@@ -33,8 +33,8 @@ export function analyzeLocation(query?: string, location?: string) {
   return post<AnalysisResponse>("/api/analyze/location", { query, location });
 }
 
-export function analyzeRecommendations(query?: string, factor?: string) {
-  return post<AnalysisResponse>("/api/analyze/recommendations", { query, factor });
+export function analyzeRecommendations(query?: string, factor?: string, context?: string) {
+  return post<AnalysisResponse>("/api/analyze/recommendations", { query, factor, context });
 }
 
 export function chatMessage(message: string, sessionId?: string) {
