@@ -1,0 +1,37 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Monroe County Crash Analysis" [level=1] [ref=e5]
+        - paragraph [ref=e6]: AI-powered geographic analysis & infrastructure recommendations • 2003–2015 data
+    - main [ref=e7]:
+      - generic [ref=e8]:
+        - heading "Insight Flow" [level=2] [ref=e9]
+        - paragraph [ref=e10]: Walk through each step to build a complete picture of crash patterns and interventions.
+        - generic [ref=e11]:
+          - generic [ref=e12]:
+            - generic [ref=e13]:
+              - generic [ref=e14]: "1"
+              - heading "Data Overview" [level=3] [ref=e15]
+            - paragraph [ref=e16]: "Get a high-level summary of all crash data: totals, top factors, and injury breakdown."
+            - button "Run Analysis" [ref=e17] [cursor=pointer]
+          - generic [ref=e18]:
+            - generic [ref=e19]:
+              - generic [ref=e20]: "2"
+              - heading "Temporal Patterns" [level=3] [ref=e21]
+            - paragraph [ref=e22]: Discover when crashes happen — peak hours, seasonal trends, weekend vs weekday, and year-over-year changes.
+            - button "Run Analysis" [ref=e23] [cursor=pointer]
+          - generic [ref=e24]:
+            - generic [ref=e25]:
+              - generic [ref=e26]: "3"
+              - heading "Crash Hotspots" [level=3] [ref=e27]
+            - paragraph [ref=e28]: Discover the most dangerous intersections and areas in Monroe County.
+            - button "Run Analysis" [ref=e29] [cursor=pointer]
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - generic [ref=e32]: "4"
+              - heading "Infrastructure Recommendations" [level=3] [ref=e33]
+            - paragraph [ref=e34]: Get AI-powered suggestions for road improvements, signals, and safety measures.
+            - button "Run Analysis" [ref=e35] [cursor=pointer]
+    - button "Toggle chat" [ref=e36] [cursor=pointer]: 💬
+  - alert [ref=e37]

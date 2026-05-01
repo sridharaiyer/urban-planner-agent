@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+/* ── Analysis card markdown styling ── */
+
+.analysis-content h1,
+.analysis-content h2,
+.analysis-content h3,
+.analysis-content h4 {
+  @apply text-gray-800 font-semibold mt-3 mb-1.5 first:mt-0;
+}
+
+.analysis-content h1 {
+  @apply text-sm border-b border-gray-200 pb-1;
+}
+
+.analysis-content h2 {
+  @apply text-sm border-b border-gray-200 pb-1;
+}
+
+.analysis-content h3 {
+  @apply text-xs font-semibold uppercase tracking-wide text-gray-600;
+}
+
+.analysis-content strong {
+  @apply text-gray-900 font-semibold;
+}
+
+.analysis-content ul {
+  @apply my-2 ml-1 space-y-1 list-none;
+}
+
+.analysis-content ul li {
+  @apply text-sm text-gray-700 pl-0;
+}
+
+.analysis-content ol {
+  @apply my-2 space-y-2 list-none pl-0;
+}
+
+.analysis-content ol li {
+  @apply text-sm text-gray-700 pl-0;
+}
+
+.analysis-content p {
+  @apply text-sm text-gray-700 my-2 first:mt-0 last:mb-0;
+}
+
+.analysis-content .table-wrap {
+  @apply overflow-x-auto -mx-1 px-1;
+}
+
+.analysis-content table {
+  @apply w-full text-xs my-3 border-collapse rounded-md overflow-hidden table-auto;
+}
+
+.analysis-content thead {
+  @apply bg-blue-50;
+}
+
+.analysis-content th {
+  @apply px-3 py-2 text-left font-semibold text-blue-800 border-b-2 border-blue-200 text-xs uppercase tracking-wide;
+}
+
+.analysis-content td {
+  @apply px-3 py-1.5 border-b border-gray-100 text-gray-700;
+}
+
+.analysis-content tbody tr:hover {
+  @apply bg-blue-50/40;
+}
+
+.analysis-content tbody tr:last-child td {
+  @apply border-b-0;
+}
+
+.analysis-content hr {
+  @apply my-3 border-gray-200;
+}
+
+.analysis-content blockquote {
+  @apply border-l-4 border-amber-400 bg-amber-50 pl-3 py-1 my-3 text-sm text-amber-900 rounded-r;
+}
